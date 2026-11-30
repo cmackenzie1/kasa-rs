@@ -17,7 +17,7 @@ tokio = { workspace = true }
 tracing = { workspace = true }
 tracing-subscriber = { workspace = true }
 futures = { workspace = true }
-prometheus-client = "0.24.0"
+prometheus-client = "0.26.0"
 axum = "0.8.8"
 serde_json = { workspace = true }
 
