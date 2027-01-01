@@ -1,5 +1,5 @@
 # Build stage
-FROM rust:1.100 AS builder
+FROM rust:1.101 AS builder
 
 WORKDIR /app
 
